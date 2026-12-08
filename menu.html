@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Full menu with prices: Andhra meals, biriyanis, starters and gravies at Nagarjuna, Koramangala.">
+  <title>Menu | Nagarjuna Koramangala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;600;700&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-bar">
+    <a href="index.html" class="brand">Nagarjuna<span>Since 1984 &middot; Koramangala</span></a>
+    <button id="menu-toggle" aria-label="Open menu">&#9776;</button>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="contact.html">Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner" style="background-image: linear-gradient(rgba(20, 38, 28, 0.82), rgba(20, 38, 28, 0.9)), url('images/meal.jpg');">
+    <div class="container"><p class="eyebrow">Nagarjuna &middot; Koramangala</p><h1>The Menu</h1><p>Meals, biriyanis, starters and gravies.</p></div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="gallery g3" style="margin-bottom:50px;">
+        <figure><img src="images/dish-bhojanam.jpg" alt="Bhojanam, the Andhra meal on a banana leaf" loading="lazy"><figcaption>Bhojanam</figcaption></figure>
+        <figure><img src="images/dish-chicken65.jpg" alt="Chicken 65" loading="lazy"><figcaption>Chicken 65</figcaption></figure>
+        <figure><img src="images/dish-vegbiryani.jpg" alt="Vegetable biryani" loading="lazy"><figcaption>Vegetable biryani</figcaption></figure>
+        <figure><img src="images/dish-chilli.jpg" alt="Chilli chicken" loading="lazy"><figcaption>Chilli chicken</figcaption></figure>
+        <figure><img src="images/dish-peppermutton.jpg" alt="Pepper mutton" loading="lazy"><figcaption>Pepper mutton</figcaption></figure>
+        <figure><img src="images/dish-mushroom.jpg" alt="Mushroom curry" loading="lazy"><figcaption>Mushroom curry</figcaption></figure>
+      </div>
+      <p class="section-sub">Prices are in rupees, copied from the restaurant's printed menu, and can change. The green square marks vegetarian dishes and the red one marks non-veg.</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="veg">Veg</button>
+        <button class="filter-btn" data-filter="nonveg">Non-veg</button>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Meals and Biriyanis</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Bhojanam</span> / <span class="en">Andhra Meals</span></h3><p>The full banana-leaf meal. Hot rice and ghee keep coming, with rasam, sambar, spinach dal, a vegetable, chutney, buttermilk and papads. Curd and the sweet of the day finish it. Not shareable.</p></div><span class="price">350</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Tarkari Biriyani</span> / <span class="en">Vegetable Biriyani</span></h3><p>Basmati rice cooked with fresh vegetables and a gentle hand with the spice, Coastal Andhra style. Comes with raita.</p></div><span class="price">305</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Biriyani</span> / <span class="en">Chicken Biriyani</span></h3><p>Juicy chicken and mildly spiced basmati, inspired by Coastal Andhra. Served with raita and sherva.</p></div><span class="price">400</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Mamsam Biriyani</span> / <span class="en">Mutton Biriyani</span></h3><p>Lamb cooked slowly with basmati until it turns tender, a Coastal Andhra speciality. Raita and sherva on the side.</p></div><span class="price">465</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="en">Mutton Kheema Biriyani</span></h3><p>Spicy minced lamb and rich masalas worked through basmati. Raita and sherva on the side.</p></div><span class="price">415</span></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Vegetarian Starters</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Junnu Mukkala Sholay</span> / <span class="en">Paneer Sholay</span></h3><p>Paneer cubes fried in batter, then tossed in a spicy, yoghurt-based sholay masala with curry leaves.</p></div><span class="price">345</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Kosu Puvvu Sholay</span> / <span class="en">Gobi Sholay</span></h3><p>Cauliflower fried in batter and coated in the same spicy sholay masala.</p></div><span class="price">300</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Mokka Jonna Sholay</span> / <span class="en">Babycorn Sholay</span></h3><p>Baby corn, battered, fried and tossed in sholay masala with curry leaves.</p></div><span class="price">300</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Puttagodugula Sholay</span> / <span class="en">Mushroom Sholay</span></h3><p>Farm-fresh button mushrooms fried in batter and finished in sholay masala.</p></div><span class="price">330</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Junnu Mukkala Miriyala Vepudu</span> / <span class="en">Paneer Pepper Fry</span></h3><p>Fried paneer cubes in a black pepper masala, with fresh ground coriander and green chillies.</p></div><span class="price">345</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Kosu Puvvu Miriyala Vepudu</span> / <span class="en">Gobi Pepper Fry</span></h3><p>Cauliflower florets fried and tossed in a black pepper masala with coriander and green chillies.</p></div><span class="price">300</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Mokka Jonna Miriyala Vepudu</span> / <span class="en">Baby Corn Pepper Fry</span></h3><p>Baby corn fried in batter and tossed in black pepper masala.</p></div><span class="price">300</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Puttagodugula Miriyala Vepudu</span> / <span class="en">Mushroom Pepper Fry</span></h3><p>Button mushrooms fried in batter and tossed in black pepper masala with fresh coriander.</p></div><span class="price">330</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="te">Podi Tarkari Vepudu</span> / <span class="en">Crispy Podi Vegetable</span></h3><p>Mixed vegetables fried crisp and rolled in our own Andhra pappula podi and ghee, with green chillies and curry leaves.</p></div><span class="price">330</span></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Non-veg Starters</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Sholay</span> / <span class="en">Chicken Sholay Kebab</span></h3><p>Boneless chicken, battered and fried, then tossed in a rich yoghurt sholay masala with our signature spices and curry leaves.</p></div><span class="price">415</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Iguru</span> / <span class="en">Chicken Fry</span></h3><p>Chicken marinated in native Andhra spices and fresh ginger-garlic, then cooked in its own juices.</p></div><span class="price">340</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Pakodi</span> / <span class="en">Chicken Kebab</span></h3><p>Marinated chicken, battered and fried in a hand-pound masala. Served with onions and a lemon wedge.</p></div><span class="price">370</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Rekkala Kabab</span> / <span class="en">Chicken Lollipop</span></h3><p>Chicken winglets shaped into lollipops and fried in a hand-pound masala.</p></div><span class="price">405</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi Sixer</span> / <span class="en">Chicken Sixer</span></h3><p>Boneless chicken, battered and fried, then sauteed with fresh garlic, green chillies and coriander. Crisp outside, flavourful inside.</p></div><span class="price">435</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Kodi 65</span> / <span class="en">Chicken 65</span></h3><p>Not your usual Chicken 65. Chicken legs in mild Andhra spices, parboiled and deep fried, four pieces to a plate.</p></div><span class="price">405</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Veinchina Kodi Mukkalu</span> / <span class="en">Chicken Nagarjuna Roast</span></h3><p>A classic Nellore preparation. Boneless chicken sauteed in a peppery masala and roasted in ghee until dry.</p></div><span class="price">455</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Podi Kodi Vepudu</span> / <span class="en">Podi Chicken</span></h3><p>Cubes of chicken fried dry and tossed in our in-house pappula podi and ghee, with green chillies and curry leaves.</p></div><span class="price">455</span></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Chicken and Mutton Fry</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Veinchina Kodi Mukkalu</span> / <span class="en">Chicken Roast</span></h3><p>A signature from our classic menu. Chicken in a peppery masala, roasted in ghee until dry, four pieces.</p></div><span class="price">400</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Pacha Karam Kodi</span> / <span class="en">Chicken Chilli</span></h3><p>On the menu since 1984. Chicken in a rich green chilli sauce, and a must have.</p></div><span class="price">410</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Pacha Karam Kodi (Boneless)</span> / <span class="en">Chicken Chilli</span></h3><p>The traditional chilli chicken, boneless. A spicy kick for any Andhra meal.</p></div><span class="price">435</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Miriyala Kodi Vepudu</span> / <span class="en">Chicken Pepper</span></h3><p>Boneless chicken simmered in a hot black pepper sauce with onion.</p></div><span class="price">425</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Nimmakaya Kodi Iguru</span> / <span class="en">Lemon Chicken</span></h3><p>Boneless chicken, semi dry and mild, sauteed with onions, lemon and chopped ginger.</p></div><span class="price">410</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Natu Kodi Vepudu</span> / <span class="en">Country Chicken Fry</span></h3><p>Country chicken cooked in Andhra spices and fresh ginger-garlic, in its own juices.</p></div><span class="price">380</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Mamsam Iguru</span> / <span class="en">Mutton Fry</span></h3><p>Mutton marinated with Andhra spices and ginger-garlic paste, then slow cooked in its own juices.</p></div><span class="price">450</span></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Mutton, Fish and Prawns</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Veinchina Mamsam</span> / <span class="en">Mutton Roast</span></h3><p>A Nellore signature from our classic menu. Mutton in rich hand-pound spices and curry leaves, sauteed in ghee until dry.</p></div><span class="price">520</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Miriyala Mamsam Iguru</span> / <span class="en">Pepper Mutton</span></h3><p>Boneless mutton simmered in a hot black pepper sauce with onion and curry leaves.</p></div><span class="price">495</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Mamsam Kaima Undalu</span> / <span class="en">Mutton Kheema Balls</span></h3><p>Minced lamb and Bengal gram rolled into eight balls with Andhra spices. They go well with biriyani or a meal, and come with pudina chutney.</p></div><span class="price">410</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Vanjaram Fry</span> / <span class="en">Anjal Fish Fry</span></h3><p>A slice of seer fish in a thin batter with hand-pounded masalas, fried to perfection. From our classic menu.</p></div><span class="price">555</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="en">Fish 65</span></h3><p>A newer addition for boneless lovers. Battered fish sauteed with fresh garlic, green chillies and coriander.</p></div><span class="price">435</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="en">Fish Simhapuri</span></h3><p>White pomfret, deep fried and finished in an in-house masala of dry coconut and red chillies. Our founder's recipe and a must try.</p></div><span class="price">630</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Royyala Sholay Vepudu</span> / <span class="en">Prawn Sholay Kebab</span></h3><p>Fresh prawns in a mild batter, tossed in Andhra sholay masala and our signature spices.</p></div><span class="price">505</span></div></div>
+          <div class="dish" data-type="nonveg"><div class="item-row"><span class="mark nonveg" title="Non-veg"></span><div class="item-body"><h3><span class="te">Miriyala Royalla Iguru</span> / <span class="en">Prawn Pepper Fry</span></h3><p>Fresh prawns simmered in hot black pepper sauce with onion and freshly ground pepper.</p></div><span class="price">505</span></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2 class="menu-head">Gravies, Vegetarian</h2>
+        <div class="menu-list">
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="en">Mixed Vegetable Curry</span></h3><p>Assorted vegetables in a gravy of onions and tomatoes, tempered with whole spices. Eat it with Indian breads.</p></div><span class="price">310</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="en">Paneer Butter Masala</span></h3><p>Paneer cubes in a creamy, mild tomato gravy with butter cream and a blend of spices.</p></div><span class="price">340</span></div></div>
+          <div class="dish" data-type="veg"><div class="item-row"><span class="mark veg" title="Veg"></span><div class="item-body"><h3><span class="en">Mushroom Curry</span></h3><p>Farm-fresh button mushrooms in an onion and tomato gravy with aromatic spices. Pairs well with breads.</p></div><span class="price">335</span></div></div>
+        </div>
+      </div>
+      <p id="no-items" class="section-sub" style="display:none; margin-top:20px;">Nothing in this category.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Nagarjuna, 138, 1st Cross, KHB Colony, Koramangala 5th Block, Bengaluru 560095.</p>
+    <p>Student project for IIMBx Website Development, built with the owner's permission. AI tools were used to assist development. Menu, logo and dish photos belong to Nagarjuna; the other photos are AI-generated illustrations.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

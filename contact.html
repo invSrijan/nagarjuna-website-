@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Address, map and contact form for Nagarjuna, Koramangala 5th Block.">
+  <title>Visit | Nagarjuna Koramangala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;600;700&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="container nav-bar">
+    <a href="index.html" class="brand">Nagarjuna<span>Since 1984 &middot; Koramangala</span></a>
+    <button id="menu-toggle" aria-label="Open menu">&#9776;</button>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" class="active">Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-banner" style="background-image: linear-gradient(rgba(20, 38, 28, 0.82), rgba(20, 38, 28, 0.9)), url('images/storefront.jpg');">
+    <div class="container"><p class="eyebrow">Nagarjuna &middot; Koramangala</p><h1>Plan your visit</h1><p>Ask about group seating, celebrations or timings.</p></div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="two-col" style="align-items:start;">
+        <div>
+          <ul class="info-list">
+            <li><strong>Address</strong>Nagarjuna, 138, 1st Cross, KHB Colony, Koramangala 5th Block, Bengaluru 560095</li>
+            <li><strong>Phone</strong><span class="todo">confirm the branch number with the owner</span></li>
+            <li><strong>Opening hours</strong><span class="todo">add daily timings</span></li>
+            <li><strong>Cuisine</strong>Andhra, South Indian and biryani</li>
+          </ul>
+          <div class="side-photo"><img src="images/storefront.jpg" alt="Restaurant entrance with a green awning and lanterns at dusk" loading="lazy"></div>
+        </div>
+        <form id="contact-form" novalidate>
+          <label for="name">Your name</label>
+          <input type="text" id="name" placeholder="e.g. Ananya">
+          <div class="error" id="name-error"></div>
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="you@example.com">
+          <div class="error" id="email-error"></div>
+          <label for="reason">I want to</label>
+          <select id="reason">
+            <option value="inquiry">Ask a question</option>
+            <option value="group">Plan a group visit</option>
+            <option value="celebration">Plan a celebration</option>
+            <option value="feedback">Share feedback</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us a little more"></textarea>
+          <div class="error" id="message-error"></div>
+          <button type="submit" class="btn dark">Send message</button>
+          <div class="success" id="success-msg"></div>
+        </form>
+      </div>
+      <div class="map-wrap">
+        <iframe title="Map of Nagarjuna, Koramangala 5th Block" loading="lazy"
+          src="https://www.google.com/maps?q=Nagarjuna+138+1st+Cross+KHB+Colony+Koramangala+5th+Block+Bengaluru&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="year">2026</span> Nagarjuna, 138, 1st Cross, KHB Colony, Koramangala 5th Block, Bengaluru 560095.</p>
+    <p>Student project for IIMBx Website Development, built with the owner's permission. AI tools were used to assist development. Menu, logo and dish photos belong to Nagarjuna; the other photos are AI-generated illustrations.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
